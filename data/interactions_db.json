@@ -1,0 +1,47 @@
+{
+    "_description": "Verified drug interaction knowledge base for MedMinder. Sources: FDA, DrugBank, clinical literature.",
+    "_version": "1.0.0",
+    "_last_updated": "2026-06-01",
+    "interactions": [
+        {
+            "drug_1": "warfarin",
+            "drug_2": "aspirin",
+            "severity": "critical",
+            "mechanism": "Both medications thin the blood through different mechanisms. Combined use significantly increases bleeding risk.",
+            "risk": "Greatly increased risk of serious or life-threatening bleeding.",
+            "recommendation": "Avoid combination unless directed by doctor."
+        },
+        {
+            "drug_1": "warfarin",
+            "drug_2": "ibuprofen",
+            "severity": "critical",
+            "mechanism": "Ibuprofen inhibits platelet function and damages stomach lining. Combined with warfarin, bleeding risk is severe.",
+            "risk": "Significantly increased risk of GI bleeding.",
+            "recommendation": "Use acetaminophen instead of ibuprofen while on warfarin."
+        },
+        {
+            "drug_1": "metformin",
+            "drug_2": "ibuprofen",
+            "severity": "moderate",
+            "mechanism": "NSAIDs can reduce kidney function, affecting metformin clearance.",
+            "risk": "Potential for lactic acidosis with prolonged NSAID use.",
+            "recommendation": "Short-term ibuprofen acceptable. Avoid prolonged use."
+        },
+        {
+            "drug_1": "lisinopril",
+            "drug_2": "ibuprofen",
+            "severity": "moderate",
+            "mechanism": "NSAIDs reduce blood pressure-lowering effect of ACE inhibitors.",
+            "risk": "Reduced blood pressure control. Potential kidney issues.",
+            "recommendation": "Monitor blood pressure. Consider acetaminophen."
+        },
+        {
+            "drug_1": "aspirin",
+            "drug_2": "ibuprofen",
+            "severity": "major",
+            "mechanism": "Ibuprofen can block aspirin's antiplatelet effect.",
+            "risk": "Reduced cardiovascular protection. Increased GI bleeding.",
+            "recommendation": "Take aspirin 30+ minutes before ibuprofen if both needed."
+        }
+    ]
+}

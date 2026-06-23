@@ -1,0 +1,13 @@
+{
+    "wake_time": "6:30 AM",
+    "sleep_time": "10:30 PM",
+    "breakfast_time": "7:30 AM",
+    "lunch_time": "12:30 PM",
+    "dinner_time": "6:30 PM",
+    "snack_time": "3:00 PM",
+    "timezone": "America/New_York",
+    "dietary_restrictions": ["none"],
+    "preferred_pharmacy": "Community Pharmacy",
+    "emergency_contact": "Not configured",
+    "doctor_name": "Not configured"
+}
